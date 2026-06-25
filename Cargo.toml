@@ -1,0 +1,17 @@
+[package]
+name = "bitfield-decoder"
+version = "0.1.0"
+edition = "2021"
+authors = ["Cole Mercer"]
+license = "MIT"
+description = "Decode integer bitflags into named fields from a mask spec."
+
+[lib]
+name = "bitfield_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bitfield-decoder"
+path = "src/main.rs"
+
+[dependencies]
